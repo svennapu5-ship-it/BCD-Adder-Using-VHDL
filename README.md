@@ -1,4 +1,4 @@
-# BCD-Adder-Using-VHDL
+# Strain gauge torque measurement
 #  Arduino-Based Torque Monitoring System
 
 ##  Project Overview
